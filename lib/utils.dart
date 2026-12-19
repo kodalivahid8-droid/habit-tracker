@@ -1,5 +1,5 @@
-import 'package:flutter/widgets.dart';
-import 'package:intl/intl.dart';
+import 'dart:ui' show TextDirection;
+import 'package:intl/intl.dart' hide TextDirection;
 
 /// Date key used in the database, e.g. 2026-12-19.
 String dateKey(DateTime d) => DateFormat('yyyy-MM-dd').format(d);
